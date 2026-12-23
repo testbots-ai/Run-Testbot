@@ -1,14 +1,14 @@
 {
-  "name": "Github Execution",
-  "testBotId": "71efa1d6-74e7-4453-bbb4-ae6fd14334dd",
+  "name": "Github CI/CD",
+  "testBotId": "8c6d0434-0097-4122-97d6-0f955038f396",
   "executionConfiguration": {
-    "baseUrl": "207240c3-aaa9-4f09-8952-0696ce3a9ae8",
+    "baseUrl": "2c58f307-3848-4c87-be17-98e5c7867d18",
     "browser": "Chrome",
     "browserVersion": "147.0",
     "closeBrowserAfterEachExecution": true,
     "customProperties": [],
     "type": "Web",
-    "gridId": "16678db2-3d7f-41d5-98fe-5af269f18964",
+    "gridId": "b925c983-274d-463a-83d2-e05daa81e28e",
     "excludeToBeRepairedTest": false,
     "gridUrl": "",
     "gridUrlForExecution": "",
@@ -27,12 +27,15 @@
         "browser": "Chrome",
         "browserVersion": "147.0",
         "resolution": "1920x1080",
-        "gridId": "16678db2-3d7f-41d5-98fe-5af269f18964",
+        "gridId": "b925c983-274d-463a-83d2-e05daa81e28e",
         "gridUrl": null,
         "profileId": null,
-        "profileName": null
+        "profileName": null,
+        "deviceUdid": null,
+        "deviceType": null
       }
     ],
-    "targetBranchName": "utap-sanity-build"
+    "deviceDisplayName": null,
+    "targetBranchName": "MP_Test"
   }
 }
